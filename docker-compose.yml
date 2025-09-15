@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  project:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: video_retranscription
+    ports:
+      - "8888:8888"
+    volumes:
+      - .:/project
+    working_dir: /project
+    tty: true
+    stdin_open: true
